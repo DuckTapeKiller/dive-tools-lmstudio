@@ -1,0 +1,22 @@
+{
+  "name": "lms-plugin-dive-tools",
+  "version": "1.0.0",
+  "description": "Dive's skills as an LM Studio tools provider: web search, deep research, Wikipedia, Britannica, Wiktionary, etymology, fact check, web scraper, calculator, notes, time/date, and shell.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "lms dev",
+    "push": "lms push",
+    "typecheck": "tsc --noEmit"
+  },
+  "author": "DuckTapeKiller",
+  "license": "MIT",
+  "dependencies": {
+    "@lmstudio/sdk": "1.4.0",
+    "cheerio": "^1.0.0",
+    "zod": "3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.8",
+    "typescript": "^5.5.4"
+  }
+}
